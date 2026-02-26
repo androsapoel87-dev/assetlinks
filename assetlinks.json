@@ -1,0 +1,10 @@
+{
+"relation": ["delegate_permission/common.handle_all_urls"],
+"target": {
+"namespace": "android_app",
+"package_name": "branded.mbbe549196330456ba215a85c136284c7.nicosiataxiservice",
+"sha256_cert_fingerprints": [
+"C8:40:B0:67:01:F6:63:90:5B:9F:6E:83:FA:40:F6:36:61:DF:5D:80:0B:10:39:02:AB:C7:70:60:ED:1E:BA:A4"
+]
+}
+}
